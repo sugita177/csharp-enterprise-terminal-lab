@@ -1,0 +1,19 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.trx
+*.coverage
+
+# OS
+.DS_Store
+
+# Local mentor configuration (excluded from Git)
+AGENTS.md
+agents.md

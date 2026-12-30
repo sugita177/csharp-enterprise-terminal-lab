@@ -1,0 +1,11 @@
+services:
+  dotnet:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - nuget-cache:/root/.nuget/packages
+    command: sleep infinity
+
+volumes:
+  nuget-cache:
